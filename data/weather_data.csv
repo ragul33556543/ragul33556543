@@ -1,0 +1,11 @@
+location,temperature,humidity,rainfall,wind_speed,weather_condition,rain_probability
+Coimbatore,27.8,72.1,57.6,10.7,Cloudy,42
+Madurai,25.1,90.6,80.1,19.5,Light Rain,66
+Thanjavur,22.8,52.8,108.9,8.0,Heavy Rain,98
+Erode,36.3,90.6,67.2,8.2,Heavy Rain,84
+Salem,23.4,53.1,28.6,8.2,Partly Cloudy,24
+Tiruchirappalli,34.4,62.6,19.5,11.5,Partly Cloudy,16
+Vellore,26.4,66.8,40.6,6.9,Cloudy,42
+Nagercoil,24.8,76.7,9.5,19.5,Sunny,12
+Dindigul,30.0,55.4,122.4,14.2,Heavy Rain,95
+Villupuram,26.8,48.6,23.5,6.6,Partly Cloudy,21
